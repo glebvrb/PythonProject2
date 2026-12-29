@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Заметки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="title_block">
+            <h1 class="title">📝 Заметки</h1>
+            <h3 class="under_title">  Ваш личный органайзер заметок / 4 заметки</h3>
+        </div>
+        <div class="add_note">
+            <h2 class="add_note_title">
+                ⊕ Добавить заметку
+            </h2>
+            <select class="select_note_type">
+                <option value="" disabled selected> Выберите тип заметки</option>
+                <option value="work"> Работа</option>
+                <option value="personal"> Личное</option>
+                <option value="study"> Учёба</option>
+            </select>
+            <textarea class="note_enter" placeholder="Введите текст заметки"></textarea>
+            <input type="text" placeholder="Время в формате: 13:57" class="input_time_note">
+            <input type="text" placeholder="Дата: (можно указать 'сегодня' или 'вчера')" class="input_time_note data_of_note">
+
+            <button class="save_note" type="button"> + Добавить заметку</button>
+            <button class="save_note_no" type="button"> Отмена</button>
+        </div>
+        <div class="my_notes">
+            <div class="my_notes_header">
+                <h2 class="my_notes_title"> Мои заметки</h2>
+                <button class="load_api_button">📥 Загрузить из интернета</button>
+            </div>
+            
+            <div class="status_box"></div>
+            <div class="notes_list"></div>
+        </div>
+        <div class="fast_note">
+            <input type="text" placeholder="Введите быструю заметку" class="input_fast_note">
+            <button type="button" class="fast_note_save">Сохранить</button>
+        </div>
+        <div class="open_um">
+            <a class="open_um_bt" href="https://nd.umschool.net/schedule/?type=lesson&month=5&year=2026" target="_blank"> Открыть Умскул</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

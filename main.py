@@ -14,6 +14,7 @@ class CreateBook(BaseModel):
     author: str
 
 
+
 class UpdateBook(BaseModel):
     title: str | None = None
     author: str | None = None
