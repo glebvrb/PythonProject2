@@ -21,7 +21,7 @@ class UpdateBook(BaseModel):
 
 
 app = FastAPI()
-
+#мега имба
 
 @app.get("/")
 def hello():
